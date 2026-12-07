@@ -3,9 +3,6 @@
 **Author:** Arsenii Shabrov  
 **Framework:** PyTorch, Scikit-Learn, NumPy  
 **Previous Repositories:**  
-* [Tensor Forge: Visual AI Architecture Sandbox & PyTorch Game](https://github.com)  
-* [Backpropagation-Free 2D Geometric Topologies in PyTorch](https://github.com)  
-* [Multi-Pass Inner Dialogue & Dynamic Routing in PyTorch](https://github.com)
 
 ---
 
