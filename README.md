@@ -2,7 +2,6 @@
 
 **Author:** Arsenii Shabrov  
 **Framework:** PyTorch, Scikit-Learn, NumPy  
-**Previous Repositories:**  
 
 ---
 
